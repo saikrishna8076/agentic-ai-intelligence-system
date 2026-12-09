@@ -1,4 +1,4 @@
-import streamlit as st
+﻿import streamlit as st
 import requests
 import time
 
@@ -15,7 +15,7 @@ def call_llm(prompt, retries=3):
     }
 
     payload = {
-        "model": "llama-3.1-8b-instant",
+        "model": "openai/gpt-oss-20b",
         "messages": [
             {"role": "user", "content": prompt}
         ],
