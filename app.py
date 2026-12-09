@@ -1,4 +1,4 @@
-import streamlit as st
+﻿import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
@@ -19,8 +19,8 @@ from utils.agent_timeline import show_agent_timeline
 
 st.set_page_config(page_title="Agentic AI Intelligence System", layout="wide")
 
-st.title("🤖 Agentic AI Intelligence System")
-st.caption("Built by Trinadh Kolluboyina")
+st.title("ðŸ¤– Agentic AI Intelligence System")
+st.caption("Built by Sai Krishna")
 
 mode = st.sidebar.selectbox(
 "Select AI Agent",
