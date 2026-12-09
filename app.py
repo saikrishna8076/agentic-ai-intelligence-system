@@ -19,7 +19,7 @@ from utils.agent_timeline import show_agent_timeline
 
 st.set_page_config(page_title="Agentic AI Intelligence System", layout="wide")
 
-st.title("ðŸ¤– Agentic AI Intelligence System")
+st.title("\U0001F916 Agentic AI Intelligence System")
 st.caption("Built by Sai Krishna")
 
 mode = st.sidebar.selectbox(
@@ -223,5 +223,6 @@ if time.time() - st.session_state.last_run < 2:
     st.stop()
 
 st.session_state.last_run = time.time()
+
 
 
