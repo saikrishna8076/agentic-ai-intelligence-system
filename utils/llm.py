@@ -20,7 +20,7 @@ def call_llm(prompt, retries=3):
             {"role": "user", "content": prompt}
         ],
         "temperature": 0.3,
-        "max_tokens": 700
+        "max_tokens": 2500
     }
 
     for attempt in range(retries):
@@ -60,3 +60,4 @@ def call_llm(prompt, retries=3):
                 return f"LLM request failed: {str(e)}"
 
     return "LLM request failed after retries."
+
