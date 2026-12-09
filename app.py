@@ -224,3 +224,4 @@ if time.time() - st.session_state.last_run < 2:
 
 st.session_state.last_run = time.time()
 
+
